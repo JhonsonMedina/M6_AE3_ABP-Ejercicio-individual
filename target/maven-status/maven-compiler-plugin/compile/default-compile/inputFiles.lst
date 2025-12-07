@@ -1,0 +1,9 @@
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\BibliotecaApplication.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jpa\repository\LibroRepository.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jpa\entity\LibroEntity.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jdbc\dao\LibroDAO.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jdbc\model\Libro.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jdbc\service\LibroServiceJdbc.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jpa\service\LibroServiceJpa.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jpa\repository\AutorRepository.java
+C:\Users\jhons\Documents\Modulo 6\M6_AE3_ABP-Ejercicio individual\inventario-biblioteca\src\main\java\com\biblioteca\jpa\entity\AutorEntity.java
